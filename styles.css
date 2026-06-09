@@ -85,8 +85,8 @@ nav a:hover {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(4, 10, 30, 0.96) 0%, rgba(5, 22, 76, 0.8) 47%, rgba(5, 22, 76, 0.42) 100%),
-    url("assets/brand/hero-support.jpg") right center / contain no-repeat,
+    linear-gradient(90deg, rgba(4, 10, 30, 0.96) 0%, rgba(5, 22, 76, 0.82) 48%, rgba(5, 22, 76, 0.34) 100%),
+    url("assets/gallery/hero-girl-phone.png") right center / contain no-repeat,
     linear-gradient(135deg, #050812 0%, #061b5c 58%, #0d6fde 100%);
   transform: scale(1.02);
 }
@@ -270,7 +270,7 @@ h1 {
 .package-card img {
   width: 100%;
   aspect-ratio: 4 / 5;
-  object-fit: cover;
+  object-fit: contain;
   object-position: top center;
   background: var(--blue-soft);
 }
@@ -290,6 +290,7 @@ h1 {
 }
 
 .package-top h3 {
+  min-width: 0;
   margin: 0;
   color: var(--blue-dark);
   font-size: 1.18rem;
@@ -300,6 +301,7 @@ h1 {
   flex: 0 0 auto;
   color: var(--blue);
   font-size: 1.45rem;
+  white-space: nowrap;
 }
 
 .package-body p {
@@ -426,8 +428,9 @@ figcaption {
 .contact {
   color: var(--white);
   background:
-    linear-gradient(90deg, rgba(3, 10, 35, 0.92), rgba(6, 27, 92, 0.84)),
-    url("assets/gallery/secure-legacy-elder.jpg") center / cover no-repeat;
+    linear-gradient(90deg, rgba(3, 10, 35, 0.96), rgba(6, 27, 92, 0.82), rgba(6, 27, 92, 0.34)),
+    url("assets/gallery/footer-man-glasses.png") left center / contain no-repeat,
+    linear-gradient(135deg, #050812 0%, #061b5c 58%, #0d6fde 100%);
 }
 
 .contact h2 {
@@ -538,8 +541,8 @@ footer p {
 
   .hero-bg {
     background:
-      linear-gradient(180deg, rgba(4, 10, 30, 0.94) 0%, rgba(5, 22, 76, 0.84) 62%, rgba(5, 22, 76, 0.52) 100%),
-      url("assets/brand/hero-support.jpg") right top / contain no-repeat,
+      linear-gradient(180deg, rgba(4, 10, 30, 0.95) 0%, rgba(5, 22, 76, 0.88) 58%, rgba(5, 22, 76, 0.66) 100%),
+      url("assets/gallery/hero-girl-phone.png") center top / cover no-repeat,
       linear-gradient(135deg, #050812 0%, #061b5c 58%, #0d6fde 100%);
   }
 
@@ -584,11 +587,47 @@ footer p {
     width: 100%;
   }
 
+  .hero-logo {
+    width: min(255px, 78vw);
+    margin-bottom: 16px;
+  }
+
+  .hero-copy {
+    margin-top: 16px;
+  }
+
+  .hero-actions {
+    margin-top: 18px;
+  }
+
+  .contact-strip {
+    margin-top: 16px;
+  }
+
   .casket-grid {
     grid-template-columns: 1fr;
   }
 
   .package-card img {
-    aspect-ratio: 1 / 1.15;
+    aspect-ratio: 1 / 1.08;
+    object-fit: contain;
+    padding: 8px;
+  }
+
+  .package-body {
+    padding: 18px 16px 20px;
+  }
+
+  .package-top {
+    align-items: center;
+    gap: 10px;
+  }
+
+  .package-top h3 {
+    font-size: 1.05rem;
+  }
+
+  .package-top strong {
+    font-size: 1.28rem;
   }
 }
